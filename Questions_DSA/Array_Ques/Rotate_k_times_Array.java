@@ -1,4 +1,4 @@
-package Questions_DSA;
+package Questions_DSA.Array_Ques;
 
 import java.util.Scanner;
 
